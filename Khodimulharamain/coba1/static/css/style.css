@@ -1,0 +1,133 @@
+.social-media-section {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.social-media-section h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #003366;
+}
+
+.social-media-section p {
+  color: #666;
+  margin-bottom: 2rem;
+}
+
+.social-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.social-item {
+  background-color: #fff;
+  border-radius: 1rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  width: 320px;
+  padding: 1rem;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.social-badge {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  padding: 0.25rem 0.5rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: bold;
+  color: #fff;
+  z-index: 10;
+}
+
+.youtube-badge {
+  background-color: #ff0000;
+}
+
+.tiktok-badge {
+  background-color: #000;
+}
+
+.video-thumbnail {
+  position: relative;
+  width: 100%;
+  height: 180px;
+  border-radius: 1rem;
+  overflow: hidden;
+  cursor: pointer;
+  background-color: #eee;
+}
+
+.video-thumbnail img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.play-button {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.play-button i {
+  font-size: 1.5rem;
+  color: #333;
+}
+
+.social-info {
+  text-align: center;
+  margin-top: 1rem;
+}
+
+.social-info h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.social-info p {
+  font-size: 0.9rem;
+  color: #555;
+  margin-bottom: 1rem;
+  padding: 0 0.5rem;
+}
+
+.channel-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 600;
+  padding: 0.5rem 1rem;
+  border-radius: 9999px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.youtube-btn {
+  background-color: #ff0000;
+  color: #fff;
+}
+
+.tiktok-btn {
+  background-color: #000;
+  color: #fff;
+}
+
+.channel-btn:hover {
+  opacity: 0.9;
+}
